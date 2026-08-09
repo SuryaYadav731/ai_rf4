@@ -1,0 +1,17 @@
+name: ai_rf
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - uhd
+  - gnuradio
+  - gnuradio-uhd
+  - soapysdr
+  - soapysdr-module-uhd
+  - numpy
+  - scipy
+  - matplotlib
+  - scikit-learn
+  - pandas
+  - pip
